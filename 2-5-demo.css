@@ -1,0 +1,57 @@
+.cv-phone{width:250px;height:500px;border-radius:38px;padding:11px;background:linear-gradient(145deg,#2b2b30,#0c0c0e);box-shadow:0 30px 60px #0006,inset 0 0 0 2px #444}
+.cv-phone-notch{width:76px;height:20px;top:16px;margin-left:-38px;border-radius:12px}
+.cv-phone-body{inset:11px 11px 56px;border-radius:28px 28px 0 0}
+.cv-phone-nav{left:11px;right:11px;bottom:11px;height:46px;border-radius:0 0 28px 28px}
+.cv-phone-nav button{transition:transform .15s,background .2s}.cv-phone-nav button:active{transform:scale(.88)}
+.cv-scr{position:relative;padding:34px 12px 8px;font-size:12px;display:flex;flex-direction:column;overflow:hidden}
+.cv-scr-flex{display:flex;flex-direction:column}
+.cv-fill{display:flex;flex-direction:column;flex:1;min-height:0}
+.cv-scroll{overflow-y:auto;flex:1;min-height:0;scrollbar-width:none}.cv-scroll::-webkit-scrollbar{display:none}
+.cv-scr button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cv-scr-top{font-size:15px}
+.cv-cartbtn{position:relative;border:0;background:#f1f1f3;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;color:#251f21}
+.cv-badge{position:absolute;top:-4px;right:-4px;background:var(--cv-accent);color:#fff;border-radius:10px;min-width:16px;height:16px;font:700 10px/16px sans-serif;text-align:center;font-style:normal;animation:cv-pop .25s}
+@keyframes cv-pop{from{transform:scale(.4)}to{transform:scale(1)}}
+.cv-chips{display:flex;gap:6px;margin-bottom:8px;overflow-x:auto;scrollbar-width:none}
+.cv-chips button{border:0;background:#f1f1f3;color:#555;border-radius:14px;padding:5px 11px;white-space:nowrap;transition:.2s}
+.cv-chips button.is-on{background:var(--cv-accent);color:#fff}
+.cv-scr-grid{align-content:start}
+.cv-tile{background:#fafafb;border-radius:14px;padding:5px;animation:cv-rise .3s both}
+.cv-tile-img{height:64px}
+.cv-tile-row{display:flex;justify-content:space-between;align-items:center}
+.cv-add{width:24px;height:24px;border-radius:50%;border:0;background:var(--cv-soft);color:var(--cv-accent);font-weight:700;font-size:14px;transition:transform .15s}
+.cv-add:active{transform:scale(.8)}.cv-add.is-on{background:var(--cv-accent);color:#fff}
+.cv-back{border:0;background:none;color:var(--cv-accent);padding:0;font-size:13px}
+.cv-list{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;min-height:0}
+.cv-row{display:flex;align-items:center;gap:8px;background:#fafafb;border-radius:12px;padding:6px}
+.cv-mini{width:34px;height:34px;border-radius:10px;flex:none}
+.cv-mini.c0{background:linear-gradient(135deg,#4f46e5,#6fc1ff)}.cv-mini.c1{background:linear-gradient(135deg,#b45309,#ffb86b)}.cv-mini.c2{background:linear-gradient(135deg,#1b8f6a,#7de0b9)}.cv-mini.c3{background:linear-gradient(135deg,#7a4bd0,#c9a8ff)}
+.cv-grow1{flex:1;display:flex;flex-direction:column}.cv-grow1 span{color:#777}
+.cv-qty{display:flex;align-items:center;gap:5px}.cv-qty button{width:20px;height:20px;border-radius:50%;border:0;background:#e9e9ee}.cv-qty em{font-style:normal;min-width:10px;text-align:center}
+.cv-empty{text-align:center;color:#999;margin-top:40px}
+.cv-cta{border:0;border-radius:14px;background:var(--cv-accent);color:#fff;padding:11px;font-weight:700;margin:8px 0;transition:.2s}.cv-cta:disabled{opacity:.4}.cv-cta:active{transform:scale(.97)}
+.cv-done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;animation:cv-pop .3s}.cv-done span{color:#777}
+.cv-check{width:54px;height:54px;border-radius:50%;background:#1b8f6a;color:#fff;font-size:28px;display:grid;place-items:center}
+.cv-who{display:flex;align-items:center;gap:7px}.cv-who span{display:flex;flex-direction:column;line-height:1.1}.cv-who em{font-style:normal;font-size:10px;color:#1b8f6a}
+.cv-av{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#7a4bd0,#c9a8ff);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:13px}
+.cv-bubbles{padding-bottom:6px}
+.cv-bubbles .b{margin:0;padding:7px 10px;border-radius:14px;max-width:80%;line-height:1.3;animation:cv-pop .2s;transform-origin:bottom}
+.cv-bubbles .b.l{background:#eceef2;align-self:flex-start;border-bottom-left-radius:4px}
+.cv-bubbles .b.r{background:var(--cv-accent);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.cv-typing{letter-spacing:2px;animation:cv-blink 1s infinite!important}@keyframes cv-blink{50%{opacity:.4}}
+.cv-compose{display:flex;gap:6px;padding:6px 0 2px}
+.cv-compose input{flex:1;min-width:0;border:0;background:#f1f1f3;border-radius:16px;padding:8px 10px;font-size:16px;transform:scale(.75);transform-origin:left center;width:133%;margin-right:-33%;outline:none}
+.cv-compose button{width:32px;height:32px;border-radius:50%;border:0;background:var(--cv-accent);color:#fff;flex:none}
+.cv-unit{border:0;background:#ffffffb3;border-radius:12px;padding:4px 9px}
+.cv-temp{font-size:60px;margin:6px 0 0;transition:.2s}
+.cv-hours{gap:2px;padding:6px 3px;overflow:hidden}
+.cv-hours button{border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 3px;border-radius:10px;flex:1;min-width:0;font-size:10px;transition:.2s}
+.cv-hours button.is-on{background:var(--cv-accent);color:#fff}.cv-hours button.is-on i{color:#fff}
+.cv-pseg{display:flex;background:#f1f1f3;border-radius:12px;padding:2px}.cv-pseg button{border:0;background:transparent;border-radius:10px;padding:3px 8px;font-size:11px}.cv-pseg button.is-on{background:#fff;box-shadow:0 1px 3px #0002}
+.cv-minibars{height:200px;gap:8px}
+.cv-minibars button{flex:1;border:0;background:transparent;padding:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;gap:4px}
+.cv-minibars button em{flex:none;opacity:.35;transition:height .4s,opacity .2s}.cv-minibars button.is-on em{opacity:1}
+.cv-minibars button i{font-style:normal;font-size:10px;color:#777;text-align:center}
+.cv-chips{flex-wrap:nowrap}.cv-chips button{flex:none}
+.cv-scr-top{gap:6px}.cv-scr-top>b{flex:none}
+.cv-pseg{flex:none;margin-left:auto}.cv-pseg button{flex:none;padding:3px 7px;font-size:10px;color:#555;background:transparent}.cv-pseg button.is-on{background:#fff;color:#251f21}
