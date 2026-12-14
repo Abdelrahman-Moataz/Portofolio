@@ -357,7 +357,7 @@ function EggQuestCardPreview() {
           })
         : k("button", {type:"button", className:"eq-start", onClick:()=>setStarted(true), children:[
             D("img", {
-              src:"eggquest-home-b1210-1425.jpg", width:585, height:1215,
+              src:"eggquest-home-b1214-1450.jpg", width:585, height:1266,
               loading:"lazy", decoding:"async", alt:""
             }),
             D("span", {children:"Start live preview"})
