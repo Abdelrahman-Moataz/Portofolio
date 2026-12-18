@@ -11,7 +11,7 @@ h1{font-size:1.7rem;margin-bottom:.2rem}h2{font-size:1.15rem;margin-top:2rem}
 .box{background:#f5f7fa;border:1px solid #e2e8f0;border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0}
 label{display:block;font-weight:600;margin:.8rem 0 .3rem}
 input,textarea{width:100%;padding:.6rem .7rem;border:1px solid #cbd5e1;border-radius:8px;font:inherit;box-sizing:border-box}
-button{margin-top:1rem;background:#0ea5e9;color:#fff;border:0;border-radius:10px;padding:.7rem 1.2rem;font:inherit;font-weight:600;cursor:pointer}
+button,.btn2{margin-top:.4rem;margin-right:.5rem;background:#0ea5e9;color:#fff;border:0;border-radius:10px;padding:.7rem 1.2rem;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
 ul{padding-left:1.2rem}li{margin:.35rem 0}
 hr{margin:2.5rem 0;border:0;border-top:1px solid #ddd}
 [dir=rtl]{text-align:right}
@@ -27,14 +27,15 @@ hr{margin:2.5rem 0;border:0;border-top:1px solid #ddd}
 <p>Open EggQuest, go to <strong>Profile</strong>, and tap <strong>Delete account</strong>. Confirm, and the account is deleted straight away.</p>
 
 <h2>Delete it from this page</h2>
-<p>Fill this in and we will delete the account and reply to confirm, within 7 days. Use the email address on the account so we can match it.</p>
-<form id="f">
-  <label for="email">The email address on your EggQuest account</label>
-  <input id="email" type="email" required placeholder="you@example.com">
-  <label for="note">Anything else we should know (optional)</label>
-  <textarea id="note" rows="3"></textarea>
-  <button type="submit">Request deletion</button>
-</form>
+<p>Send the request by email to the address below. We delete the account and reply to confirm within 7 days. Write from the email address on the account so we can match it.</p>
+
+<div class="box">
+<p style="margin:0 0 .4rem"><strong>Abdelrahman.MoatazRefaat@gmail.com</strong></p>
+<p style="margin:0 0 .8rem;font-size:.95rem;color:#475569">Subject: Delete my EggQuest account. Add the email address on the account if you write from a different one.</p>
+<button type="button" id="copy">Copy the address</button>
+<a class="btn2" href="mailto:Abdelrahman.MoatazRefaat@gmail.com?subject=Delete%20my%20EggQuest%20account">Open your mail app</a>
+<p style="margin:.9rem 0 0;font-size:.9rem;color:#64748b">If the button does not open anything, copy the address above and write from your own mail app. The request works either way.</p>
+</div>
 
 <div class="box">
 <h2 style="margin-top:0">What gets deleted</h2>
@@ -62,7 +63,15 @@ hr{margin:2.5rem 0;border:0;border-top:1px solid #ddd}
 <h2>الحذف من داخل اللعبة</h2>
 <p>افتح EggQuest، ثم <strong>الملف الشخصي</strong>، ثم اضغط <strong>حذف الحساب</strong> وأكّد. يُحذف الحساب فوراً.</p>
 <h2>الحذف من هذه الصفحة</h2>
-<p>املأ البيانات وسنحذف الحساب ونرد عليك بالتأكيد خلال 7 أيام. استخدم نفس البريد المسجّل في الحساب.</p>
+<p>أرسل الطلب بالبريد إلى العنوان التالي. نحذف الحساب ونرد بالتأكيد خلال 7 أيام. اكتب من نفس البريد المسجّل في الحساب حتى نستطيع مطابقته.</p>
+<div class="box">
+<p style="margin:0 0 .4rem"><strong>Abdelrahman.MoatazRefaat@gmail.com</strong></p>
+<p style="margin:0 0 .8rem;font-size:.95rem;color:#475569">الموضوع: حذف حساب EggQuest. واذكر البريد المسجّل في الحساب إذا كتبت من بريد آخر.</p>
+<button type="button" id="copy2">انسخ العنوان</button>
+<a class="btn2" href="mailto:Abdelrahman.MoatazRefaat@gmail.com?subject=%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%20EggQuest">افتح تطبيق البريد</a>
+<p style="margin:.9rem 0 0;font-size:.9rem;color:#64748b">إذا لم يفتح الزر شيئاً، انسخ العنوان أعلاه واكتب من تطبيق بريدك. الطلب يصل في الحالتين.</p>
+</div>
+
 <h2>ما الذي يُحذف</h2>
 <ul>
 <li>الحساب، بما فيه البريد الإلكتروني الذي سجّلت به؛</li>
@@ -76,15 +85,19 @@ hr{margin:2.5rem 0;border:0;border-top:1px solid #ddd}
 </div>
 
 <script>
-document.getElementById('f').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var email = document.getElementById('email').value.trim();
-  var note = document.getElementById('note').value.trim();
-  var body = 'Please delete my EggQuest account.\n\nAccount email: ' + email + (note ? '\n\n' + note : '');
-  window.location.href = 'mailto:Abdelrahman.MoatazRefaat@gmail.com'
-    + '?subject=' + encodeURIComponent('Delete my EggQuest account')
-    + '&body=' + encodeURIComponent(body);
-});
+function copyAddr(btn) {
+  var addr = 'Abdelrahman.MoatazRefaat@gmail.com';
+  var done = function () { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = t; }, 1600); };
+  if (navigator.clipboard) { navigator.clipboard.writeText(addr).then(done, function () {}); }
+  else {
+    var ta = document.createElement('textarea');
+    ta.value = addr; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+}
+var c1 = document.getElementById('copy'); if (c1) c1.addEventListener('click', function () { copyAddr(c1); });
+var c2 = document.getElementById('copy2'); if (c2) c2.addEventListener('click', function () { copyAddr(c2); });
 </script>
 </body>
 </html>
