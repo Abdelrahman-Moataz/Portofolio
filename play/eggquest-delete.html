@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your EggQuest account</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1.2rem;line-height:1.65;color:#1d1d1f}
+h1{font-size:1.7rem;margin-bottom:.2rem}h2{font-size:1.15rem;margin-top:2rem}
+.meta{color:#666;font-size:.9rem}
+.box{background:#f5f7fa;border:1px solid #e2e8f0;border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0}
+label{display:block;font-weight:600;margin:.8rem 0 .3rem}
+input,textarea{width:100%;padding:.6rem .7rem;border:1px solid #cbd5e1;border-radius:8px;font:inherit;box-sizing:border-box}
+button{margin-top:1rem;background:#0ea5e9;color:#fff;border:0;border-radius:10px;padding:.7rem 1.2rem;font:inherit;font-weight:600;cursor:pointer}
+ul{padding-left:1.2rem}li{margin:.35rem 0}
+hr{margin:2.5rem 0;border:0;border-top:1px solid #ddd}
+[dir=rtl]{text-align:right}
+</style>
+</head>
+<body>
+<h1>Delete your EggQuest account</h1>
+<p class="meta">EggQuest (EggFlap Level Journey) &middot; com.abdelrahmanmoataz.eggquest &middot; Last updated 18 December 2026</p>
+
+<p>You can delete your EggQuest account in the game or from this page. Either way it is the same deletion and it is permanent.</p>
+
+<h2>Delete it in the game</h2>
+<p>Open EggQuest, go to <strong>Profile</strong>, and tap <strong>Delete account</strong>. Confirm, and the account is deleted straight away.</p>
+
+<h2>Delete it from this page</h2>
+<p>Fill this in and we will delete the account and reply to confirm, within 7 days. Use the email address on the account so we can match it.</p>
+<form id="f">
+  <label for="email">The email address on your EggQuest account</label>
+  <input id="email" type="email" required placeholder="you@example.com">
+  <label for="note">Anything else we should know (optional)</label>
+  <textarea id="note" rows="3"></textarea>
+  <button type="submit">Request deletion</button>
+</form>
+
+<div class="box">
+<h2 style="margin-top:0">What gets deleted</h2>
+<ul>
+<li>your account, including the email address you signed up with;</li>
+<li>the save stored with the account: levels, stars, eggs, the birds you own and your best scores.</li>
+</ul>
+<p style="margin-bottom:0">Nothing else is kept. We do not hold a copy of your password, and there is no backup of a deleted account to restore later.</p>
+</div>
+
+<div class="box">
+<h2 style="margin-top:0">What stays</h2>
+<p style="margin-bottom:0">The save on your own phone stays where it is. After the account is gone the game carries on as a guest with the same progress, and nothing is uploaded anywhere. To remove that too, uninstall the game or clear its storage from Android settings.</p>
+</div>
+
+<h2>Contact</h2>
+<p>Abdelrahman Moataz &middot; <a href="mailto:Abdelrahman.MoatazRefaat@gmail.com">Abdelrahman.MoatazRefaat@gmail.com</a></p>
+
+<hr>
+
+<div dir="rtl" lang="ar">
+<h1>حذف حساب EggQuest</h1>
+<p class="meta">EggQuest (EggFlap Level Journey) &middot; com.abdelrahmanmoataz.eggquest &middot; آخر تحديث 18 ديسمبر 2026</p>
+<p>يمكنك حذف حسابك في EggQuest من داخل اللعبة أو من هذه الصفحة. الحذف واحد في الحالتين، ولا يمكن التراجع عنه.</p>
+<h2>الحذف من داخل اللعبة</h2>
+<p>افتح EggQuest، ثم <strong>الملف الشخصي</strong>، ثم اضغط <strong>حذف الحساب</strong> وأكّد. يُحذف الحساب فوراً.</p>
+<h2>الحذف من هذه الصفحة</h2>
+<p>املأ البيانات وسنحذف الحساب ونرد عليك بالتأكيد خلال 7 أيام. استخدم نفس البريد المسجّل في الحساب.</p>
+<h2>ما الذي يُحذف</h2>
+<ul>
+<li>الحساب، بما فيه البريد الإلكتروني الذي سجّلت به؛</li>
+<li>الحفظ المخزّن مع الحساب: المراحل والنجوم والبيض والطيور التي تملكها وأفضل نتائجك.</li>
+</ul>
+<p>لا يُحفظ أي شيء آخر. لا نحتفظ بكلمة المرور، ولا توجد نسخة احتياطية من حساب محذوف يمكن استرجاعها.</p>
+<h2>ما الذي يبقى</h2>
+<p>الحفظ الموجود على هاتفك يبقى في مكانه. بعد حذف الحساب تكمل اللعبة كضيف بنفس التقدم، ولا يُرفع شيء إلى أي مكان. ولإزالة هذا أيضاً، احذف اللعبة أو امسح بياناتها من إعدادات أندرويد.</p>
+<h2>التواصل</h2>
+<p>عبدالرحمن معتز &middot; <a href="mailto:Abdelrahman.MoatazRefaat@gmail.com">Abdelrahman.MoatazRefaat@gmail.com</a></p>
+</div>
+
+<script>
+document.getElementById('f').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var email = document.getElementById('email').value.trim();
+  var note = document.getElementById('note').value.trim();
+  var body = 'Please delete my EggQuest account.\n\nAccount email: ' + email + (note ? '\n\n' + note : '');
+  window.location.href = 'mailto:Abdelrahman.MoatazRefaat@gmail.com'
+    + '?subject=' + encodeURIComponent('Delete my EggQuest account')
+    + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
